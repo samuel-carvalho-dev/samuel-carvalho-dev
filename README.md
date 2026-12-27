@@ -1,28 +1,30 @@
-![Samuel Carvalho, Ciência da Computação. Busca estágio em Dados/BI ou Suporte/Infra](imagens/perfil.svg)
+# Samuel Carvalho
 
-Estudo Ciência da Computação e busco estágio em **Dados/BI** ou **Suporte/Infraestrutura**, remoto ou híbrido.
+Ciência da Computação, UNIFEOB
 
-## Linguagens
+**Linguagens:** Python, C, C++, Dart e SQL
 
-- **Uso:** C e Dart
-- **Aprendendo:** Python e SQL
-
-## Ferramentas e assuntos
-
-- **Dados:** Power BI e MySQL
-- **IA:** Ollama e ChromaDB
-- **Estudando:** Linux e redes (curso da Cisco)
+**Ferramentas e assuntos:** Power BI, MySQL, IA local, bancos vetoriais, Internet das Coisas (IoT), Git e GitHub
 
 ## Projetos
 
-[![ia-memoria-obsidian: responde com as suas notas e mostra de onde tirou](imagens/ia-memoria.svg)](https://github.com/samuel-carvalho-dev/ia-memoria-obsidian)
+### [Assistente de IA com notas do Obsidian](https://github.com/samuel-carvalho-dev/ia-memoria-obsidian)
 
-**[ia-memoria-obsidian](https://github.com/samuel-carvalho-dev/ia-memoria-obsidian)** roda inteiro no meu computador, com Python, ChromaDB e Ollama. Nos testes, a busca confundia "OSINT" com "OSI", e resolvi juntando busca por título e por significado.
+Responde perguntas usando as minhas anotações e mostra de qual nota tirou a resposta. A IA roda no próprio computador, sem enviar as notas para a nuvem.
 
-[![EasyAir: o ar-condicionado que percebe quando a sala esvazia](imagens/easyair.svg)](https://github.com/samuel-carvalho-dev/Projeto-EasyAir)
+- **Feito com:** Python, ChromaDB e Ollama
+- **O que aprendi:** RAG (buscar os textos certos antes de a IA responder), busca por significado, bancos vetoriais e como rodar um modelo de IA local
 
-**[EasyAir](https://github.com/samuel-carvalho-dev/Projeto-EasyAir)** usa uma placa ESP32 com sensores para imitar o controle remoto do ar. O aplicativo, em React, conversa com a placa por MQTT.
+### [EasyAir](https://github.com/samuel-carvalho-dev/Projeto-EasyAir)
 
-[![AgroGestor: quanto de insumo cada talhão realmente gasta](imagens/agrogestor.svg)](https://github.com/PI67feob/PI_2026_02)
+Controla o ar-condicionado de uma sala por aplicativo. Também liga sozinho quando há gente e está quente, e desliga depois de 5 minutos sem movimento.
 
-**[AgroGestor](https://github.com/PI67feob/PI_2026_02)** é o projeto em equipe do 2º semestre da faculdade. Estou na frente de Business Intelligence.
+- **Feito com:** ESP32, C++, MQTT, React e TypeScript
+- **O que aprendi:** leitura de sensores, comunicação entre placa e aplicativo por MQTT e envio de sinais infravermelhos
+
+### [AgroGestor](https://github.com/PI67feob/PI_2026_02)
+
+Registra o uso de insumos agrícolas em cada talhão, converte as doses e calcula desperdício e quantidade a comprar. É um projeto em equipe, e eu estou na frente de Business Intelligence.
+
+- **Feito com:** Dart, MySQL e Power BI
+- **O que aprendi:** análise de dados com Power BI, organização de dados em banco e trabalho em equipe pelo GitHub
