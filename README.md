@@ -22,9 +22,26 @@ Controla o ar-condicionado de uma sala por aplicativo. Também liga sozinho quan
 - **Feito com:** ESP32, C++, MQTT, React e TypeScript
 - **O que aprendi:** leitura de sensores, comunicação entre placa e aplicativo por MQTT e envio de sinais infravermelhos
 
-### [AgroGestor](https://github.com/PI67feob/PI_2026_02)
+### AgroGestor
 
-Registra o uso de insumos agrícolas em cada talhão, converte as doses e calcula desperdício e quantidade a comprar. É um projeto em equipe, e eu estou na frente de Business Intelligence.
+Sistema de controle de insumos agrícolas, feito em equipe de 6 pessoas para uma propriedade rural em atividade e a partir de entrevista com o produtor. Foi pensado para substituir a ficha de papel: registra cada aplicação, converte as doses, controla compras e estoque e mostra onde há desperdício.
 
-- **Feito com:** Dart, MySQL e Power BI
-- **O que aprendi:** análise de dados com Power BI, organização de dados em banco e trabalho em equipe pelo GitHub
+O projeto tem três partes ligadas entre si:
+
+- **Aplicação em Dart:** aplica as regras da fazenda, recusa dados inválidos e tem mais de 700 testes automatizados.
+- **Banco MySQL:** 11 tabelas e 14 gatilhos de auditoria, que registram o que foi alterado, por quem e quando.
+- **Painel no Power BI, a parte em que atuei:** 6 páginas com filtros, cada uma feita para responder a uma pergunta do produtor.
+
+| Página do painel | Pergunta que responde |
+|---|---|
+| Visão geral | Como está a safra até agora? |
+| Insumos | Quais produtos são mais usados e quais mais se perdem? |
+| Desperdício | Onde e por que há desperdício, e quanto ele custa? |
+| Aplicadores e operação | Quem aplica, como e com que desvio da dose prevista? |
+| Compras e estoque | As compras acompanham o uso? O estoque cobre o que está programado? |
+| Calendário e sazonalidade | Quando se aplica e quando é preciso refazer por causa do clima? |
+
+- **Feito com:** Power BI, MySQL e Dart
+- **O que aprendi:** transformar perguntas de um cliente em indicadores, comparar o previsto com o realizado, calcular custo de desperdício e estoque teórico, e trabalhar em equipe pelo GitHub
+
+Os dados da propriedade são confidenciais, por isso não há imagens do painel aqui.
