@@ -8,6 +8,13 @@ Ciência da Computação, UNIFEOB
 
 ## Projetos
 
+### [AI Sniffer](https://github.com/samuel-carvalho-dev/AI-Sniffer)
+
+Observa a rede do meu PC, avisa quando algo foge do normal e gera um relatório. Uma IA local explica o que aconteceu, sem enviar os dados para a nuvem. Escrevi a primeira versão aprendendo, e a maior foi construída com o Claude a partir dela.
+
+- **Feito com:** Python, Scapy e Ollama
+- **O que aprendi:** captura de pacotes, o que são DNS e ARP e como dar regras a uma IA local para ela não inventar
+
 ### [Assistente de IA com notas do Obsidian](https://github.com/samuel-carvalho-dev/ia-memoria-obsidian)
 
 Responde perguntas usando as minhas anotações e mostra de qual nota tirou a resposta. A IA roda no próprio computador, sem enviar as notas para a nuvem.
