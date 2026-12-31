@@ -4,7 +4,7 @@ Ciência da Computação, UNIFEOB
 
 **Linguagens:** Python, C, C++, Dart e SQL
 
-**Ferramentas e assuntos:** Power BI, MySQL, IA local, bancos vetoriais, Internet das Coisas (IoT), Git e GitHub
+**Ferramentas e assuntos:** Power BI, MySQL, IA local (Ollama e Gemma), RAG, embeddings, bancos vetoriais (ChromaDB), engenharia de prompt, agentes com MCP, n8n, Claude Code, redes, Internet das Coisas (IoT), Git e GitHub
 
 ## Projetos
 
@@ -16,23 +16,23 @@ Monitor de rede com IA local. Captura o tráfego, identifica qual programa está
 - **IA com limites:** o Python decide os alertas e a IA só explica; a resposta é conferida antes de entrar no relatório
 - **Qualidade:** testes automatizados e modo demonstração com tráfego inventado
 - **Feito com:** Python, Scapy, psutil e Ollama (Gemma)
-- **O que aprendi:** captura e classificação de pacotes, DNS e ARP, e engenharia de prompt para uma IA não inventar
+- **O que apliquei:** análise de tráfego com Scapy e Wireshark (ARP, DNS, TCP/UDP), integração de um LLM local em Python e engenharia de prompt para reduzir alucinações, separando a detecção por regras da explicação pela IA
 
-Comecei escrevendo a primeira versão enquanto aprendia Python e evoluí o projeto com o Claude.
+Comecei escrevendo a primeira versão enquanto aprendia Python e integração com LLM local e evoluí o projeto com o Claude.
 
 ### [Assistente de IA com notas do Obsidian](https://github.com/samuel-carvalho-dev/ia-memoria-obsidian)
 
 Responde perguntas usando as minhas anotações e mostra de qual nota tirou a resposta. A IA roda no próprio computador, sem enviar as notas para a nuvem.
 
 - **Feito com:** Python, ChromaDB e Ollama
-- **O que aprendi:** RAG (buscar os textos certos antes de a IA responder), busca por significado, bancos vetoriais e como rodar um modelo de IA local
+- **O que apliquei:** RAG, busca por significado, bancos vetoriais e execução de um modelo de IA local
 
 ### [EasyAir](https://github.com/samuel-carvalho-dev/Projeto-EasyAir)
 
 Controla o ar-condicionado de uma sala por aplicativo. Também liga sozinho quando há gente e está quente, e desliga depois de 5 minutos sem movimento.
 
 - **Feito com:** ESP32, C++, MQTT, React e TypeScript
-- **O que aprendi:** leitura de sensores, comunicação entre placa e aplicativo por MQTT e envio de sinais infravermelhos
+- **O que apliquei:** leitura de sensores, comunicação entre placa e aplicativo por MQTT e envio de sinais infravermelhos
 
 ### AgroGestor
 
@@ -41,8 +41,8 @@ Sistema de controle de insumos agrícolas, feito em equipe de 6 pessoas para uma
 O projeto tem três partes ligadas entre si:
 
 - **Aplicação em Dart:** aplica as regras da fazenda, recusa dados inválidos e tem mais de 700 testes automatizados.
-- **Banco MySQL:** 11 tabelas e 14 gatilhos de auditoria, que registram o que foi alterado, por quem e quando.
-- **Painel no Power BI, a parte em que atuei:** 6 páginas com filtros, cada uma feita para responder a uma pergunta do produtor.
+- **Banco MySQL, em que também atuei:** 11 tabelas e 14 gatilhos de auditoria, que registram o que foi alterado, por quem e quando.
+- **Painel no Power BI, feito por mim:** 6 páginas com filtros, cada uma feita para responder a uma pergunta do produtor.
 
 | Página do painel | Pergunta que responde |
 |---|---|
@@ -54,6 +54,6 @@ O projeto tem três partes ligadas entre si:
 | Calendário e sazonalidade | Quando se aplica e quando é preciso refazer por causa do clima? |
 
 - **Feito com:** Power BI, MySQL e Dart
-- **O que aprendi:** transformar perguntas de um cliente em indicadores, comparar o previsto com o realizado, calcular custo de desperdício e estoque teórico, e trabalhar em equipe pelo GitHub
+- **O que apliquei:** transformação de perguntas do cliente em indicadores, comparação entre previsto e realizado, cálculo de custo de desperdício e de estoque teórico, e trabalho em equipe pelo GitHub
 
 Os dados da propriedade são confidenciais, por isso não há imagens do painel aqui.
