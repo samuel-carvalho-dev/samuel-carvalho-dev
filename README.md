@@ -10,10 +10,15 @@ Ciência da Computação, UNIFEOB
 
 ### [AI Sniffer](https://github.com/samuel-carvalho-dev/AI-Sniffer)
 
-Observa a rede do meu PC, avisa quando algo foge do normal e gera um relatório. Uma IA local explica o que aconteceu, sem enviar os dados para a nuvem. Escrevi a primeira versão aprendendo, e a maior foi construída com o Claude a partir dela.
+Monitor de rede com IA local. Captura o tráfego, identifica qual programa está falando com quem, aplica regras de segurança e gera um relatório visual com o que fazer. A análise é explicada por um modelo que roda no próprio PC, sem enviar dados para a nuvem.
 
-- **Feito com:** Python, Scapy e Ollama
-- **O que aprendi:** captura de pacotes, o que são DNS e ARP e como dar regras a uma IA local para ela não inventar
+- **8 verificações:** varredura de rede e de portas, ARP spoofing, aparelhos desconhecidos, DNS suspeito, dados sem criptografia, envios grandes e portas incomuns
+- **IA com limites:** o Python decide os alertas e a IA só explica; a resposta é conferida antes de entrar no relatório
+- **Qualidade:** testes automatizados e modo demonstração com tráfego inventado
+- **Feito com:** Python, Scapy, psutil e Ollama (Gemma)
+- **O que aprendi:** captura e classificação de pacotes, DNS e ARP, e engenharia de prompt para uma IA não inventar
+
+Comecei escrevendo a primeira versão enquanto aprendia Python e evoluí o projeto com o Claude.
 
 ### [Assistente de IA com notas do Obsidian](https://github.com/samuel-carvalho-dev/ia-memoria-obsidian)
 
